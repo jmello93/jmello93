@@ -6,8 +6,11 @@ Sou apaixonado por tecnologia desde sempre, por ter muito contato desde pequeno 
 Skills: Desenvolvedor Front-end | React | JavaScript | HTML | CSS | NodeJS | TypeScript | Python | Django | PostgresSQL | GitHub | Lógica de programação | Aluno em formação FullStack pela Kenzie Academy Brasil
 
 🔭 I’m currently working on this page.
-🤔 I’m looking for help with Procurando minha primeira oportunidade de ingressar na área de tecnologia
-📫 How to reach me: (17) 98206-0123
-😄 Pronouns: Ele/Dele
-⚡ Fun fact: Sou formado em Administração de Empresas e já fui Chefe de cozinha!
 
+🤔 I’m looking for help with Procurando minha primeira oportunidade de ingressar na área de tecnologia
+
+📫 How to reach me: (17) 98206-0123
+
+😄 Pronouns: Ele/Dele
+
+⚡ Fun fact: Sou formado em Administração de Empresas e já fui Chefe de cozinha!
