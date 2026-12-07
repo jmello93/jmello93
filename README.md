@@ -1,6 +1,5 @@
-## Hi there 👋
+Olá 👋, Meu nome é Julio Mello
 
-# Hi there 👋, Meu nome é Julio Mello
 Programador FullStack
 Sou apaixonado por tecnologia desde sempre, por ter muito contato desde pequeno com jogos, computador e afins, com isso, desenvolvi um raciocínio lógico muito bom, porém, decidi migrar para a área de tecnologia, apenas quando já estava consolidado no mercado de trabalho na área administrativa, tentando assim, ir atrás do que sempre gostei e quis fazer. Com isso fui atrás de estudar,na Kenzie Academy Brasil, com o curso de desenvolvimento fullstack, para tentar entrar no mercado de trabalho nessa área e poder mostrar que posso fazer mais, poder mostrar meu valor atuando no que tanto gosto de fazer
 
